@@ -1,0 +1,26 @@
+# Secrets - KHONG BAO GIO commit
+.env
+.env.*
+!.env.example
+web/data/
+web/data/app-keys.json
+
+# Dependencies & build
+node_modules/
+web/node_modules/
+web/.next/
+web/out/
+web/.vercel/
+*.tsbuildinfo
+
+# Logs
+*.log
+
+# Generated media & runtime caches (content do nguoi dung tao)
+content/_media/
+content/_zernio/
+research/_state.json
+
+# OS / editor
+.DS_Store
+Thumbs.db
