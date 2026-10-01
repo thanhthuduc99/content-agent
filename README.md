@@ -2,6 +2,10 @@
 
 App quản lý sản xuất và đăng nội dung đa nền tảng. Bạn tạo content (tự viết hoặc nhờ AI), tạo ảnh thumbnail/carousel, lên lịch, đăng 1 lần ra nhiều nền tảng qua Blotato, và quản lý comment/DM qua Zernio. Tất cả thao tác trong web app, không cần lệnh dòng.
 
+![Trang Tổng hợp của app với 3 bài demo: video YouTube, post và video ngắn](docs/images/content-overview.png)
+
+*Trang Tổng hợp: mọi content ở một chỗ, lọc theo loại, trạng thái và nền tảng.*
+
 ## Tính năng
 
 - Tạo content: viết tay hoặc để AI viết (dùng Claude Code subscription, không tốn phí API).
@@ -12,6 +16,14 @@ App quản lý sản xuất và đăng nội dung đa nền tảng. Bạn tạo 
 - Inbox qua Zernio: theo dõi comment, trả lời, ẩn, like, gửi DM riêng, tự động hóa comment to DM.
 - Analytics, trong đó YouTube analytics là tùy chọn.
 - Research: dán link YouTube/GitHub/bài viết để tóm tắt và thu thập nguồn.
+
+![Form tạo nội dung mới với chế độ AI viết hoặc tự dán](docs/images/create-content.png)
+
+*Tạo nội dung: chọn loại, kiểu và chủ đề, rồi để AI viết hoặc tự dán.*
+
+![Lịch đăng theo tháng, cột bên phải là các bài chưa lên lịch](docs/images/publishing-calendar.png)
+
+*Lịch đăng: kéo bài từ cột "Chưa lên lịch" thả vào ngày muốn đăng.*
 
 ## Cấu trúc
 
@@ -59,6 +71,10 @@ Khi sửa nội dung, có thể nhập key qua trang Settings trong app thay vì
 5. Vào trang Accounts trong app để kiểm tra các tài khoản social đã kết nối hiện ra.
 
 Để dùng comment to DM, vào zernio.com tạo webhook trỏ tới `https://<domain-cua-ban>/api/inbox/webhook`, chọn event `comment.received`.
+
+![Trang Settings với trạng thái Blotato, Zernio và ô dán Zernio API key](docs/images/settings-zernio-key.png)
+
+*Trang Settings: dán Zernio key và xem tích hợp nào đã cấu hình. App không hiện lại key.*
 
 ## Blotato: đăng bài đa nền tảng
 
