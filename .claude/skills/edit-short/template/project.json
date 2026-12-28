@@ -1,0 +1,13 @@
+{
+  "id": "my-short",
+  "name": "Tên video của bạn",
+  "language": "vi",
+  "whisper_model": "medium",
+  "caption_fixes": {
+    "Contenta": "Contentta"
+  },
+  "sfx_dir": "",
+  "broll_pages": [
+    { "name": "github-trending", "url": "https://github.com/trending", "scroll_px": 2600 }
+  ]
+}

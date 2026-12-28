@@ -1,0 +1,239 @@
+[
+ {
+  "id": "hook",
+  "a": 0.0,
+  "b": 4.04,
+  "mode": "close",
+  "eyebrow": "1 THÁNG · 100% BẰNG AI",
+  "title": "",
+  "accent": "",
+  "art": "counter",
+  "counter": {
+   "from": 0,
+   "to": 500,
+   "unit": "followers",
+   "start": 1.3,
+   "duration": 1.4
+  },
+  "label": "",
+  "heroes": [
+   2.9
+  ]
+ },
+ {
+  "id": "system",
+  "a": 4.04,
+  "b": 6.82,
+  "mode": "split",
+  "eyebrow": "HỆ THỐNG",
+  "title": "Hệ thống này",
+  "accent": "làm được gì?",
+  "art": "checklist-empty",
+  "label": "Hệ thống chạy bằng AI",
+  "heroes": [
+   6.0
+  ]
+ },
+ {
+  "id": "fanpage",
+  "a": 6.82,
+  "b": 9.88,
+  "mode": "split",
+  "eyebrow": "FANPAGE",
+  "title": "Fanpage",
+  "accent": "Contentta.",
+  "art": "device",
+  "video": "fb-screen",
+  "offset": 0.0,
+  "label": "facebook.com · Contentta",
+  "heroes": [
+   9.0
+  ]
+ },
+ {
+  "id": "videos",
+  "a": 9.88,
+  "b": 16.3,
+  "mode": "split",
+  "eyebrow": "NỘI DUNG",
+  "title": "Motion graphics.",
+  "accent": "Tin AI mới nhất.",
+  "art": "devicefan",
+  "videos": [
+   "clip-top3",
+   "clip-idea",
+   "clip-top3-b"
+  ],
+  "label": "Video dựng hoàn toàn bằng AI",
+  "heroes": [
+   13.5
+  ]
+ },
+ {
+  "id": "update",
+  "a": 16.3,
+  "b": 18.2,
+  "mode": "split",
+  "eyebrow": "ĐĂNG ĐỀU",
+  "title": "Cập nhật",
+  "accent": "trên fanpage.",
+  "art": "posts",
+  "label": "Đăng đều, tự động",
+  "heroes": [
+   17.6
+  ],
+  "posts": [
+   {
+    "title": "Video mới đã đăng",
+    "meta": "Hôm nay"
+   },
+   {
+    "title": "Video mới đã đăng",
+    "meta": "Hôm qua"
+   },
+   {
+    "title": "Video mới đã đăng",
+    "meta": "2 ngày trước"
+   }
+  ]
+ },
+ {
+  "id": "workflow",
+  "a": 18.2,
+  "b": 28.18,
+  "mode": "split",
+  "eyebrow": "QUY TRÌNH",
+  "title": "Quy trình",
+  "accent": "3 bước.",
+  "art": "workflow",
+  "steps": [
+   {
+    "text": "Tìm GitHub nổi tiếng",
+    "tick": 22.3,
+    "mock": "github"
+   },
+   {
+    "text": "AI đọc GitHub",
+    "tick": 24.9,
+    "flip": 23.08,
+    "icon": 23.4,
+    "mock": "reader"
+   },
+   {
+    "text": "AI edit video",
+    "tick": 27.4,
+    "flip": 25.44,
+    "mock": "editor"
+   }
+  ],
+  "label": "Tìm · Đọc · Edit",
+  "heroes": [
+   22.9,
+   25.3,
+   27.9
+  ]
+ },
+ {
+  "id": "many",
+  "a": 28.18,
+  "b": 32.0,
+  "mode": "full",
+  "eyebrow": "KẾT QUẢ",
+  "title": "Nhiều video.",
+  "accent": "Nhiều view.",
+  "art": "none",
+  "stamps": [
+   {
+    "text": "NHIỀU VIDEO",
+    "t": 31.0,
+    "x": 620,
+    "y": 560,
+    "rot": -7
+   }
+  ],
+  "label": "",
+  "heroes": [
+   30.5
+  ]
+ },
+ {
+  "id": "views",
+  "a": 32.0,
+  "b": 35.78,
+  "mode": "split",
+  "eyebrow": "SỐ LIỆU",
+  "title": "View thật.",
+  "accent": "Từ video AI.",
+  "art": "device",
+  "video": "fb-screen",
+  "offset": 3.45,
+  "stamps": [
+   {
+    "text": "10.000 view",
+    "t": 32.5,
+    "x": 70,
+    "y": 540,
+    "rot": -8
+   },
+   {
+    "text": "5.000 view",
+    "t": 34.0,
+    "x": 690,
+    "y": 940,
+    "rot": 6
+   }
+  ],
+  "label": "Reels · Contentta",
+  "heroes": [
+   34.8
+  ]
+ },
+ {
+  "id": "growth",
+  "a": 35.78,
+  "b": 40.6,
+  "mode": "split",
+  "eyebrow": "TĂNG TRƯỞNG",
+  "title": "0 → 500",
+  "accent": "followers.",
+  "art": "chart",
+  "counter": {
+   "from": 0,
+   "to": 500,
+   "unit": "followers",
+   "start": 38.5,
+   "duration": 1.2,
+   "note": "30 ngày"
+  },
+  "label": "Trong 1 tháng",
+  "heroes": [
+   40.0
+  ]
+ },
+ {
+  "id": "cta",
+  "a": 40.6,
+  "b": 45.139,
+  "mode": "full",
+  "eyebrow": "CHO BẠN",
+  "title": "Copy idea này.",
+  "accent": "",
+  "art": "none",
+  "pills": [
+   {
+    "text": "Bán",
+    "t": 43.4,
+    "style": "plum"
+   },
+   {
+    "text": "Dùng",
+    "t": 44.3,
+    "style": "paper"
+   }
+  ],
+  "label": "",
+  "heroes": [
+   44.6
+  ]
+ }
+]
